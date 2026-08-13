@@ -1,0 +1,163 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+>
+
+  <defs>
+
+    <radialGradient
+      id="background"
+      cx="50%"
+      cy="45%"
+      r="65%"
+    >
+      <stop
+        offset="0%"
+        stop-color="#071c2a"
+      />
+
+      <stop
+        offset="100%"
+        stop-color="#010106"
+      />
+    </radialGradient>
+
+
+    <linearGradient
+      id="cyan"
+      x1="0%"
+      y1="0%"
+      x2="100%"
+      y2="100%"
+    >
+      <stop
+        offset="0%"
+        stop-color="#8affff"
+      />
+
+      <stop
+        offset="100%"
+        stop-color="#20bce8"
+      />
+    </linearGradient>
+
+
+    <filter
+      id="glow"
+      x="-50%"
+      y="-50%"
+      width="200%"
+      height="200%"
+    >
+      <feGaussianBlur
+        stdDeviation="10"
+        result="blur"
+      />
+
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+
+    </filter>
+
+  </defs>
+
+
+  <!-- BACKGROUND -->
+
+  <rect
+    width="512"
+    height="512"
+    rx="105"
+    fill="url(#background)"
+  />
+
+
+  <!-- OUTER ORBIT -->
+
+  <ellipse
+    cx="256"
+    cy="256"
+    rx="172"
+    ry="72"
+    fill="none"
+    stroke="#54eaff"
+    stroke-width="5"
+    stroke-opacity="0.45"
+    transform="rotate(-26 256 256)"
+  />
+
+
+  <ellipse
+    cx="256"
+    cy="256"
+    rx="172"
+    ry="72"
+    fill="none"
+    stroke="#54eaff"
+    stroke-width="3"
+    stroke-opacity="0.22"
+    transform="rotate(55 256 256)"
+  />
+
+
+  <!-- CORE GLOW -->
+
+  <circle
+    cx="256"
+    cy="256"
+    r="57"
+    fill="#31daf2"
+    opacity="0.17"
+    filter="url(#glow)"
+  />
+
+
+  <!-- NX SYMBOL -->
+
+  <path
+    d="
+      M167 332
+      V180
+      H198
+      L285 286
+      V180
+      H322
+      V332
+      H291
+      L204 226
+      V332
+      Z
+    "
+    fill="url(#cyan)"
+  />
+
+
+  <path
+    d="
+      M319 180
+      H359
+      L310 253
+      L366 332
+      H324
+      L289 280
+      L319 235
+      Z
+    "
+    fill="#d8ffff"
+    opacity="0.94"
+  />
+
+
+  <!-- STAR POINT -->
+
+  <circle
+    cx="396"
+    cy="147"
+    r="8"
+    fill="#dfffff"
+    filter="url(#glow)"
+  />
+
+</svg>
